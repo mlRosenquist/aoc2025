@@ -1,0 +1,1 @@
+public record IntResult(int Part1, int Part2);

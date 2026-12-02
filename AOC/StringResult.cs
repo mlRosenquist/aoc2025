@@ -1,0 +1,1 @@
+public record StringResult(string Part1, string Part2);

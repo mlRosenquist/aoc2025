@@ -1,0 +1,28 @@
+<Project>
+
+    <PropertyGroup>
+        <!--
+            Code quality settings applied to ALL projects in this repository.
+
+            Analysis level:
+            - 'latest'        : use the most recent set of analyzer rules available in the SDK.
+            - 'latest-all'    : additionally enables rules that are normally off by default
+                                (more aggressive; expect more warnings).
+
+            To make warnings fail the build, set TreatWarningsAsErrors to true below
+            (optionally combined with WarningsAsErrors for specific rule ids).
+        -->
+        <AnalysisLevel>latest</AnalysisLevel>
+        <EnableNETAnalyzers>true</EnableNETAnalyzers>
+        <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+
+        <!--
+            Treat warnings as errors. Turn this on when you're ready to enforce it.
+            You may also want to keep specific warnings as non-fatal:
+                <WarningsAsErrors>$(WarningsAsErrors);CS0219</WarningsAsErrors>
+                <NoWarn>$(NoWarn);CA1305</NoWarn>
+        -->
+        <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    </PropertyGroup>
+
+</Project>

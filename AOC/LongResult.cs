@@ -1,0 +1,1 @@
+public record LongResult(long Part1, long Part2);
